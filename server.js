@@ -19,4 +19,6 @@ app.post("/logout", (req, res) => {
   });
 });
 
+console.log("Sun")
+
 app.listen(5000, () => console.log("Servr is running on", 5000));
