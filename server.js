@@ -13,10 +13,13 @@ app.post("/register", (req, res) => {
     message: "register done",
   });
 });
+
 app.post("/logout", (req, res) => {
   res.json({
     message: "logout done",
   });
 });
 
+
+console.log("BOSS SO MUCH")
 app.listen(5000, () => console.log("Servr is running on", 5000));
