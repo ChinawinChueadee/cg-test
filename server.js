@@ -20,6 +20,11 @@ app.post("/logout", (req, res) => {
   });
 });
 
+<<<<<<< HEAD
 
 console.log("BOSS SO MUCH")
+=======
+console.log("Sun")
+
+>>>>>>> dev
 app.listen(5000, () => console.log("Servr is running on", 5000));
