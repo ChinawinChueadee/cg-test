@@ -4,7 +4,7 @@ const app = express();
 
 app.post("/login", (req, res) => {
   res.json({
-    message: "Login Path",
+    message: "Login done",
   });
 });
 
