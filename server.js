@@ -8,4 +8,10 @@ app.post("/login", (req, res) => {
   });
 });
 
+app.post("/register", (req, res) => {
+  res.json({
+    message: "register done",
+  });
+});
+
 app.listen(5000, () => console.log("Servr is running on", 5000));
